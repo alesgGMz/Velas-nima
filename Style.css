@@ -1,0 +1,182 @@
+/* ==========================================================================
+   SELECTORES POR ETIQUETA (Afectan de forma general a todos los elementos del mismo tipo)
+   ========================================================================== */
+
+body {
+    /* Define un color de fondo beige muy suave, combinando con la marca */
+    background-color: #ede0b8; 
+    /* Aplica un color gris oscuro casi negro para que los textos tengan buena legibilidad */
+    color: #2c2c2c;
+    /* Define la tipografía primaria y alternativas en caso de que no existan en el sistema */
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    /* Elimina márgenes externos por defecto del navegador */
+    margin: 0;
+    /* Elimina rellenos internos por defecto del navegador */
+    padding: 0;
+}
+
+h2 {
+    /* Ajusta el tamaño de la fuente para subtítulos h2 */
+    font-size: 1.5rem;
+    /* Aplica un color café cálido rústico */
+    color: #6d5b4b; 
+}
+
+p {
+    /* Hace el tamaño de letra de los párrafos ligeramente mayor al estándar */
+    font-size: 1.1rem;
+    /* Ajusta la separación entre líneas de texto para que sea cómodo de leer */
+    line-height: 1.6;
+}
+
+hr {
+    /* Crea una línea sólida delgada con un tono grisáceo suave */
+    border: 1px solid #ede0b8;
+    /* Determina que la línea ocupe sólo el 80% del ancho disponible */
+    width: 80%;
+    /* Centra la línea horizontalmente y añade 20px de separación arriba y abajo */
+    margin: 20px auto;
+}
+
+footer {
+    /* Centra todo el contenido de texto que se encuentre en el footer */
+    text-align: center;
+    /* Agrega 20px de relleno arriba y abajo dentro del footer */
+    padding: 20px 0;
+    /* Añade separación externa en la parte superior */
+    margin-top: 10px;
+}
+
+/* ==========================================================================
+   SELECTORES POR ID (Tienen máxima prioridad y se usan mediante el símbolo #)
+   ========================================================================== */
+
+#main-title {
+    /* Configura una tipografía grande e impactante para el título principal */
+    font-size: 3rem;
+    /* Color de texto negro */
+    color: #1a1a1a;
+    /* Genera una separación entre letras para una estética moderna y limpia */
+    letter-spacing: 2px;
+    /* Agrega margen en la parte superior */
+    margin-top: 20px;
+    /* Hace que los cambios de propiedad (como el color en hover) duren 0.4 segundos de forma suave */
+    transition: color 0.4s ease; 
+}
+
+/* Efecto HOVER aplicado al ID del título: cambia al pasar el puntero del mouse */
+#main-title:hover {
+    /* Cambia el color a un tono marrón suave al posicionarse sobre él */
+    color: #9c7b60; 
+}
+
+/* ==========================================================================
+   SELECTORES POR CLASE (Estilos reutilizables aplicados mediante el símbolo .)
+   ========================================================================== */
+
+/* Aplicación integral del MODELO DE CAJA y de la técnica de CENTRADO */
+.main-container {
+    /* Establece un límite de ancho máximo para que el diseño no se rompa en pantallas gigantes */
+    max-width: 900px;
+    /* Centrado absoluto: 40px arriba/abajo y 'auto' reparte equitativamente los lados izquierdo y derecho */
+    margin: 40px auto; 
+    /* Agrega un colchón de espacio interno de 30px alrededor de todo su contenido */
+    padding: 30px;
+    /* Fondo completamente blanco para el bloque contenedor */
+    background-color: #ffffff;
+    /* Aplica un borde fino y sutil */
+    border: 1px solid #ede0b8;
+    /* Redondea las cuatro esquinas de la caja contenedora */
+    border-radius: 12px;
+    /* Añade una sombra de caja muy ligera y difuminada para dar profundidad */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+}
+
+.description-box {
+    /* Relleno interno de 15px en todas las direcciones */
+    padding: 15px;
+    /* Centrado horizontal y margen de 20px arriba/abajo */
+    margin: 20px auto;
+    /* Limita la caja de texto al 85% del ancho de su contenedor padre */
+    width: 85%;
+    /* Centra el texto alineándolo al medio */
+    text-align: center; 
+}
+
+/* Control del comportamiento de imágenes dentro de la estructura web */
+.hero-img {
+    /* Hace que la imagen sea completamente responsiva; nunca sobrepasará el ancho de su contenedor */
+    max-width: 100%;
+    /* Mantiene la proporción original de altura sin deformar la imagen */
+    height: auto;
+    /* Suaviza las esquinas de la foto redondeándolas */
+    border-radius: 10px;
+    /* Diseña un borde grueso tipo marco utilizando el color de fondo general */
+    border: 4px solid #f6f5f2;
+    /* Centra horizontalmente la etiqueta de imagen */
+    margin: 10px auto;
+}
+
+/* Enlace estilizado del pie de página */
+.footer-link {
+    /* Aplica el color institucional café rústico */
+    color: #6d5b4b;
+    /* Remueve la línea de subrayado que los enlaces traen por defecto */
+    text-decoration: none;
+    /* Hace la fuente un poco más gruesa */
+    font-weight: bold;
+    /* Aplica transición de 0.3 segundos para suavizar el cambio de estado */
+    transition: color 0.3s;
+}
+
+/* Efecto HOVER aplicado al enlace del footer */
+.footer-link:hover {
+    /* Aclara levemente el tono café al interactuar */
+    color: #b59275;
+    /* Devuelve el subrayado clásico únicamente cuando el usuario pasa el mouse */
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   RETO OPCIONAL: HOVER AVANZADO (Efectos de animación modernos)
+   ========================================================================== */
+
+/* Efecto avanzado para las tarjetas (Cards de Bootstrap) */
+.custom-card {
+    /* Modifica el borde estándar de la tarjeta por uno más suave */
+    border: 1px solid #ede0b8;;
+    /* Escucha transformaciones y sombras; si cambian, lo harán fluidamente durante 0.3s */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Estado hover de las tarjetas */
+.custom-card:hover {
+    /* Eleva verticalmente la tarjeta 8 píxeles hacia arriba simulando flotación */
+    transform: translateY(-8px);
+    /* Multiplica y oscurece la sombra inferior aumentando la sensación de elevación */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Efecto avanzado para el botón principal de Bootstrap */
+.custom-btn {
+    /* Sobrescribe el color oscuro de Bootstrap por un negro plano elegante */
+    background-color: #1a1a1a;
+    border-color: #1a1a1a;
+    /* Aplica relleno amplio: 12px vertical y 30px horizontal para simular un botón moderno */
+    padding: 12px 30px;
+    /* Convierte los extremos laterales en semicírculos perfectos (estilo cápsula) */
+    border-radius: 50px; 
+    /* Transición múltiple con diferentes duraciones para suavizar color, tamaño y sombras */
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+}
+
+/* Estado hover del botón principal */
+.custom-btn:hover {
+    /* Cambia al color café rústico de la marca en fondo y bordes */
+    background-color: #6d5b4b;
+    border-color: #6d5b4b;
+    /* Multiplica la escala del botón un 5% haciéndolo crecer sutilmente al pasar el mouse */
+    transform: scale(1.05); 
+    /* Añade un brillo de sombra difuminado con el mismo tono café del botón */
+    box-shadow: 0 5px 15px rgba(109, 91, 75, 0.4);
+}
